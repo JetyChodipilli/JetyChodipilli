@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-labelledby="title">
+  <title id="title">Jety Chodipilli — Java Backend Developer in Hyderabad, India</title>
+  <defs>
+    <clipPath id="frame"><rect width="1120" height="324" rx="24"/></clipPath>
+    <radialGradient id="halo" cx="80%" cy="45%" r="51%">
+      <stop stop-color="#154852"/><stop offset="1" stop-color="#0b1726"/>
+    </radialGradient>
+    <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 0 80 40M0 40 80 0" stroke="#81e2da" stroke-opacity=".1"/>
+      <circle cx="40" cy="20" r="1.6" fill="#8befda" opacity=".25"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".52" stop-color="white"/></linearGradient>
+    <mask id="side"><rect x="450" width="670" height="324" fill="url(#fade)"/></mask>
+    <linearGradient id="top" x2="1" y2="1">
+      <stop stop-color="#2c515f"/><stop offset="1" stop-color="#122434"/>
+    </linearGradient>
+    <linearGradient id="front">
+      <stop stop-color="#25475a"/><stop offset=".49" stop-color="#132838"/>
+      <stop offset=".51" stop-color="#0b1c29"/><stop offset="1" stop-color="#173443"/>
+    </linearGradient>
+    <linearGradient id="lid" x2=".2" y2="1">
+      <stop stop-color="#c1ffec"/><stop offset="1" stop-color="#46dbbc"/>
+    </linearGradient>
+    <path id="plate" d="M-111-6 -13-55Q0-61 13-55L111-6Q123 0 111 6L13 55Q0 61-13 55L-111 6Q-123 0-111-6Z"/>
+    <g id="server" stroke="#72a6af" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="url(#front)" d="M-117 0V30Q-117 34-110 37L-13 86Q0 92 13 86L110 37Q117 34 117 30V0Z"/>
+      <use xlink:href="#plate" fill="url(#top)"/>
+      <g transform="matrix(1 .5 0 1 -97 25)" stroke-linecap="round" stroke-width="5">
+        <path d="M0 0h1m10 0h1m10 0h1" stroke="#6af4cb"/>
+        <path d="M42 0h33" stroke="#091b2c"/>
+      </g>
+      <path d="M25 61v9m7-12v9m7-13v9m7-13v9m7-12v9m7-13v9m7-12v9m7-13v9m7-12v9m7-13v9m7-12v9" stroke-width="3" stroke="#386072"/>
+    </g>
+    <g id="terminal" fill="#122f39" stroke="#6bdecb" stroke-width="2">
+      <ellipse rx="10" ry="5"/><ellipse rx="4" ry="2" fill="#91ffe7" stroke="none"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="324" fill="url(#halo)"/>
+    <rect width="1120" height="324" mask="url(#side)" fill="url(#grid)"/>
+    <g transform="translate(884 92)">
+      <g fill="none" stroke="#509c9d" stroke-width="2">
+        <path d="M-82 58-210-6l-72 36-72-36M-81 86l-68-34-91 46M108 85l130-65M96 109l52-26 52 26 85-43M-28 122l-127 64-70-35-81 41M62 131l134 67 76-38"/>
+        <path d="M-174 176l-51-25-44 22M177 124l19-10M155 62l50-25M-154 22l-56-28-18 9" stroke="#79ecd4" stroke-width="3"/>
+      </g>
+      <use xlink:href="#terminal" x="-240" y="98"/>
+      <use xlink:href="#terminal" x="-210" y="-6"/>
+      <use xlink:href="#terminal" x="-155" y="186"/>
+      <use xlink:href="#terminal" x="200" y="109"/>
+      <use xlink:href="#terminal" x="196" y="198"/>
+      <use xlink:href="#plate" transform="translate(0 134) scale(1.22)" fill="#0c2230" stroke="#558c96"/>
+      <use xlink:href="#plate" transform="translate(0 125) scale(1.09)" fill="#0e3541" stroke="#55e6c5" stroke-width="2"/>
+      <use xlink:href="#server" y="76"/>
+      <use xlink:href="#server" y="38"/>
+      <use xlink:href="#server"/>
+      <use xlink:href="#plate" fill="url(#lid)" stroke="#c8fff2" stroke-width="2"/>
+      <path d="m-30-13-25 13 25 13m60-26L55 0 30 13M12-22l-24 44" stroke="#0e3d43" stroke-linejoin="round" stroke-linecap="round" stroke-width="8" fill="none"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(62 64)" fill="none" stroke="#79ead1" stroke-width="3.5">
+        <path d="M0-5a11 11 0 1 1 22 0q0 8-11 19Q0 3 0-5Z"/><circle cx="11" cy="-5" r="3"/>
+      </g>
+      <text x="100" y="71" fill="#c4dce6" font-size="21" font-weight="600" letter-spacing="3">HYDERABAD, INDIA</text>
+      <text x="56" y="166" fill="#f5fbff" font-weight="700" font-size="81" letter-spacing="-3">Jety Chodipilli<tspan fill="#64ebc8">.</tspan></text>
+      <text x="60" y="230" fill="#74ebcc" font-size="44" font-weight="600" letter-spacing="-1">Java Backend Developer</text>
+      <path d="M62 273h68" stroke="#73ebd1" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

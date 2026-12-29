@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="238" viewBox="0 0 640 238" role="img" aria-labelledby="title">
+  <title id="title">Jety Chodipilli — Java Backend Developer in Hyderabad, India</title>
+  <rect width="640" height="238" rx="22" fill="#0b1726"/>
+  <path d="m489 0 106 53 45-22M420 0l175 88 45-23m-93 173 93-47m-169 47 169-85" stroke="#21535b" stroke-width="2" fill="none"/>
+  <path d="m545 95-24 15 24 15m59-30 23 15-23 15m-18-43-24 56" transform="translate(-6 0)" stroke="#74ebcc" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="34" y="54" font-size="24" letter-spacing="3" fill="#c4dce6">HYDERABAD, INDIA</text>
+    <text x="30" y="133" font-size="67" letter-spacing="-2" fill="#f5fbff">Jety Chodipilli<tspan fill="#74ebcc">.</tspan></text>
+    <text x="34" y="192" font-size="36" fill="#74ebcc">Java Backend Developer</text>
+  </g>
+</svg>
