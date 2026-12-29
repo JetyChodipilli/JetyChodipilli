@@ -1,229 +1,98 @@
-<table>
-<tr>
-<td width="68%" valign="middle">
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/profile/compact.svg">
+  <img src="./assets/profile/cover.svg" width="100%" alt="Jety Chodipilli — Java Backend Developer in Hyderabad, India">
+</picture>
 
-### Hi, I'm
+I'm **Jety**, a Java developer at **Brainserve Groups**. I build Spring Boot APIs and test what happens when two people try to book the same seat, a payment request repeats, or a visitor checks in twice.
 
-# Jety Chodipilli
-
-## Java Backend Developer · Spring Boot · System Design
-
-**Jr. Java Developer @ Brainserve Groups Pvt. Ltd.**
-
-I work on Java/Spring Boot backends where **authorization, workflow state, transactions, asynchronous processing and recovery** need to stay correct as the application grows.
-
-My day-to-day stack is **Java, Spring Boot, PostgreSQL, Kafka, Redis and Docker**.
+**Open to Java backend roles** · Hyderabad, India
 
 <p>
-  <img src="https://img.shields.io/badge/Java-17%20%2F%2021-15324B?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-Backend-3F776B?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-Data-315A75?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kafka-Events-315A75?style=flat-square&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-State-A6533D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-Delivery-315A75?style=flat-square&logo=docker&logoColor=white" />
+  <a href="https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf"><img src="./assets/profile/resume.svg" width="118" alt="Résumé (PDF)"></a>
+  <a href="https://www.linkedin.com/in/jety-chodipilli"><img src="./assets/profile/linkedin.svg" width="118" alt="LinkedIn"></a>
+  <a href="https://jetychportfolio.netlify.app/"><img src="./assets/profile/portfolio.svg" width="118" alt="Portfolio website"></a>
+  <a href="mailto:jetychodipilli@gmail.com"><img src="./assets/profile/email.svg" width="118" alt="Email Jety"></a>
 </p>
 
-📍 **Hyderabad, India**  
-💼 **Current:** Jr. Java Developer @ Brainserve Groups Pvt. Ltd.  
-🔎 **Open to Java Backend / Spring Boot opportunities**
+## Selected work
 
-[**BrainServe Live Demo**](https://brain-serve-connect-vercel-demo.vercel.app/) · [**Portfolio**](https://jetychportfolio.netlify.app/) · [**LinkedIn**](https://www.linkedin.com/in/jetychodipilli) · [**Resume**](https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf)
+### <img src="./assets/profile/visitor.svg" width="28" align="middle" alt=""> BrainServe Connect
 
-</td>
-<td width="32%" align="center" valign="middle">
+**Visitor access and approvals** · Java 21, Spring Boot, PostgreSQL
 
-<img src="https://res.cloudinary.com/dtl11fi8q/image/upload/v1774869278/IMG_20260330_164201_qdj4z0.png" width="245" alt="Jety Chodipilli" />
+At Brainserve, I work on the handoff between the people who approve a visit and the reception team that checks visitors in. In the public implementation, one transaction assigns a badge, saves the visit, records the audit entry and queues a check-in event.
 
-**Backend Engineering**  
-**Security · Workflows · Distributed Systems**
+[**Try the demo**](https://brain-serve-connect-vercel-demo.vercel.app/) · [Check-in code](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack/blob/main/backend/src/main/java/com/brainserve/appointment/reception/application/ReceptionService.java) · [Appointment tests](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack/blob/main/backend/src/test/java/com/brainserve/appointment/appointment/AppointmentStatusTest.java)
 
-</td>
-</tr>
-</table>
+<details>
+<summary>Explore the visitor journey</summary>
 
----
+In the [live demo](https://brain-serve-connect-vercel-demo.vercel.app/), choose **Reception** to see how staff register visitors. Switch to **Security** to compare what each role can do. The demo uses sample data and requires no sign-in. [View the demo source](https://github.com/JetyChodipilli/Brainserve-Connect-client-demo).
 
+The [public Spring Boot implementation](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack) shows a separate appointment workflow. A host reviews the request, reception verifies the visitor and assigns a badge, and checkout frees the badge. The tests cover repeated check-in and attempts to reopen a completed appointment.
 
+</details>
 
-# Current Engineering Work · BrainServe Connect
+### <img src="./assets/profile/ticket.svg" width="28" align="middle" alt=""> SeatSure
 
-### Enterprise Visitor & Workforce Operations Platform
+**Movie ticket booking** · Spring Boot, Redis, MySQL, Kafka
 
-[**Live Demo →**](https://brain-serve-connect-vercel-demo.vercel.app/) · [**Public Demo →**](https://github.com/JetyChodipilli/Brainserve-Connect-client-demo) · [**Public Implementation Snapshot →**](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack)
+Two customers can pick the same seat. I built three ways to handle competing holds using Redis, optimistic locking or pessimistic locking. If a customer retries a confirmed booking with the same key, the service returns the original booking without calling payments again.
 
-[![BrainServe Snapshot CI](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack/actions/workflows/ci.yml/badge.svg)](https://github.com/JetyChodipilli/V2_Brainserve_Connect_gstack/actions/workflows/ci.yml)
+[**Repository**](https://github.com/JetyChodipilli/SeatEngine) · [Locking strategies](https://github.com/JetyChodipilli/SeatEngine/blob/main/booking-service/src/main/java/com/seatsure/booking/LockStrategies.java) · [Payment retry test](https://github.com/JetyChodipilli/SeatEngine/blob/main/booking-service/src/test/java/com/seatsure/booking/BookingServiceTest.java)
 
-BrainServe Connect is the main system I work on at Brainserve Groups.
+### <img src="./assets/profile/workflow.svg" width="28" align="middle" alt=""> Client Onboarding
 
-The working repository is private; the public demo and implementation snapshot provide reviewable product and architecture evidence without exposing the production codebase.
+**Versioned workflows** · Spring Boot, PostgreSQL, Next.js
 
-It uses a **React/TypeScript frontend and Java 21 Spring Boot backend** to handle visitor intake, approvals, employee operations, notifications, reporting and audit history across multiple organizational roles.
+A client halfway through onboarding should keep the steps they started with. I save a snapshot of the published workflow and its steps in one transaction. Teams can then revise the template for future clients without changing active projects.
 
-### Backend details
+[**Repository**](https://github.com/JetyChodipilli/Client-Onboarding) · [Workflow design](https://github.com/JetyChodipilli/Client-Onboarding/blob/main/docs/adr/0008-versioned-workflow-snapshots.md) · [Tenant isolation](https://github.com/JetyChodipilli/Client-Onboarding/blob/main/docs/adr/0004-tenant-isolation.md)
 
-- **Java 21 · Spring Boot 3.5.7 · Spring Modulith**
-- **PostgreSQL 17.2** for application data
-- **3-node Kafka KRaft cluster** for internal-call delivery
-- **Redis 7.4.1** for OTP state, rate limits and dashboard caching
-- Spring Security with JWT and role/scope checks
-- Flyway database migrations
-- transactional email/outbox processing
-- private file storage with malware scanning and controlled downloads
-- health/readiness endpoints and metrics
-- verified snapshot: **263 automated source/regression checks passed**, with separate browser verification
+### <img src="./assets/profile/chat.svg" width="28" align="middle" alt=""> getLancer
 
-### Visitor flow
+**Team workspaces** · Project chat and file sharing
 
-```mermaid
-flowchart LR
-    A["Security Intake"] --> B["Reception Verification"]
-    B --> C{"Visit route"}
-    C -->|Employee / Client| D["HR Review"]
-    D --> E["Team Lead Approval"]
-    C -->|CEO / Emergency| F["Manager Approval"]
-    F --> G["CEO Approval"]
-    E --> H["Approved Pass"]
-    G --> H
-    H --> I["Forward / Check-in"]
-    I --> J["Check-out & Audit"]
-```
+I worked on keeping client conversations separate from private team discussions. The server checks membership on each request, and a team member cannot reference a private file in a client chat.
 
-Authorization and workflow state are enforced by the backend rather than relying on UI controls.
+[**Repository**](https://github.com/JetyChodipilli/getLancer) · [Chat and file permissions](https://github.com/JetyChodipilli/getLancer/blob/main/docs/PROJECT_CHAT.md)
 
----
+## Experience
 
-## Selected Engineering Work
+**Brainserve Groups** · Junior Java Developer<br>
+I work on BrainServe Connect and test role permissions, approval flows and notifications across releases.
 
-### Client Onboarding Platform
-**Multi-tenant onboarding · versioned workflows · secure assets · client portal**
+**Quick Bitz Tech** · Java Backend Developer Intern<br>
+I used AWS SES for customer and vendor emails and Spring Scheduler to update purchase order status.
 
-[![Client Onboarding CI](https://github.com/JetyChodipilli/Client-Onboarding/actions/workflows/ci.yml/badge.svg)](https://github.com/JetyChodipilli/Client-Onboarding/actions/workflows/ci.yml)
+## Tools I use
 
-A Spring Boot modular monolith for organizations, clients, projects and onboarding workflows.
+- **APIs and security** · Java 17/21, Spring Boot, Spring Security, REST, JWT, gRPC
+- **Data and messaging** · PostgreSQL, MySQL, Spring Data JPA, Flyway, Redis, Kafka
+- **Testing and delivery** · JUnit, Mockito, Testcontainers, Maven, Docker, GitHub Actions
 
-I kept the backend as one deployable application deliberately: the harder problem here is maintaining tenant boundaries, workflow state and audit history consistently while the product evolves.
+<details>
+<summary><strong>Six more backend projects</strong></summary>
 
-Published workflow versions are immutable, so active onboarding runs keep the exact version they started with even when templates change later.
+- [Patient management](https://github.com/JetyChodipilli/Healthcare-Patient-Management-System-Microservice) · gRPC for billing calls and Kafka for analytics
+- [Payment processing](https://github.com/JetyChodipilli/Payment-Processing-Microservice-with-Stripe-and-MySQL) · Stripe and MySQL
+- [Email delivery](https://github.com/JetyChodipilli/AWS-SES-EmailSend-SpringBoot) · AWS SES and Spring Boot
+- [Employee management](https://github.com/JetyChodipilli/EmployeeManagementSystem) · Records, uploads and reports
+- [Batch processing](https://github.com/JetyChodipilli/Spring-Batch-Processing) · Spring Batch jobs
+- [File processing](https://github.com/JetyChodipilli/Spring-Boot-File-Processing-API) · Spring Boot file APIs
 
-The current public implementation includes tenant RBAC, TOTP MFA, secure client invitations, questionnaires, private asset uploads, ClamAV scanning and architecture verification with Testcontainers and ArchUnit.
+</details>
 
-**Verified Phase 6 gate:** 55 backend tests · 12 frontend unit tests · 89 browser scenarios passed.
+<details>
+<summary><strong>GitHub contribution animation</strong></summary>
 
-**Stack:** Java 17 · Spring Boot · Spring Security · PostgreSQL · Flyway · MFA · Testcontainers · ArchUnit
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JetyChodipilli/JetyChodipilli/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="Animated GitHub contribution grid" src="https://raw.githubusercontent.com/JetyChodipilli/JetyChodipilli/output/github-contribution-grid-snake.svg">
+</picture>
 
-[**Repository →**](https://github.com/JetyChodipilli/Client-Onboarding)
+</details>
 
 ---
 
-### SeatEngine / SeatSure
-**Distributed booking · locking · idempotency**
-
-A booking-system project focused on one concrete concurrency problem: multiple users can request the same limited resource, but only one booking should win.
-
-The project explores Redis, pessimistic and optimistic JPA locking, database-backed idempotency, payment compensation, Kafka outbox delivery, consumer deduplication and dead-letter handling.
-
-**Stack:** Spring Boot · Redis/JPA locking · JWT gateway security · Kafka outbox events · idempotent booking/payment
-
-[**Repository →**](https://github.com/JetyChodipilli/SeatEngine)
-
-## Backend Decisions I Care About
-
-- authorization is enforced server-side; hiding a control in the UI is not a security boundary
-- transaction boundaries follow the business change that must succeed or fail together
-- schema changes are versioned with Flyway instead of being applied manually
-- Kafka is used when asynchronous or durable delivery solves a real workflow problem
-- Redis is used for short-lived state, caching and coordination rather than as the source of truth
-- retries are designed together with idempotency and recovery behavior
-- tests cover integration boundaries and failure paths, not only happy-path methods
-
----
-
-## Backend Engineering Stack
-
-The backend technologies I am comfortable working with and discussing in an interview.
-
-### Java · Spring
-
-<p>
-  <img src="https://img.shields.io/badge/Java_8%2F17%2F21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 8/17/21" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" />
-</p>
-
-**Core Java:** OOP · Collections · Generics · JDBC · Multithreading
-
-### Data · Messaging · State
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-### Security · APIs
-
-<p>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/RBAC-44546A?style=flat-square" alt="RBAC" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
-</p>
-
-### Testing · Delivery
-
-<p>
-  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" alt="Mockito" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-### Engineering Areas
-
-**transactions · workflow design · idempotency · concurrency · asynchronous processing · retries & recovery · pagination · system design**
-
-#### Typical Backend Flow
-
-`Client / Frontend` → `Spring Boot API` → `Security` → `Business Logic` → `PostgreSQL / Redis` → `Kafka` → `External Services`
-
----
-
-## More Backend Repositories
-
-| Repository | Focus |
-|---|---|
-| [Healthcare Patient Management System](https://github.com/JetyChodipilli/Healthcare-Patient-Management-System-Microservice) | microservices learning build using Spring Boot, Kafka, gRPC, JWT, PostgreSQL and Docker |
-| [Payment Processing Microservice](https://github.com/JetyChodipilli/Payment-Processing-Microservice-with-Stripe-and-MySQL) | payment integration and persistence |
-| [AWS SES Email Service](https://github.com/JetyChodipilli/AWS-SES-EmailSend-SpringBoot) | email delivery with AWS SES |
-| [Employee Management System](https://github.com/JetyChodipilli/EmployeeManagementSystem) | employee records, uploads and reporting |
-| [Spring Batch Processing](https://github.com/JetyChodipilli/Spring-Batch-Processing) | batch processing |
-| [Spring Boot File Processing API](https://github.com/JetyChodipilli/Spring-Boot-File-Processing-API) | file-processing APIs |
-
----
-
-
-
-## Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JetyChodipilli/JetyChodipilli/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JetyChodipilli/JetyChodipilli/output/github-contribution-grid-snake.svg" />
-    <img width="100%" alt="GitHub contribution activity" src="https://raw.githubusercontent.com/JetyChodipilli/JetyChodipilli/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
-## Professional Links
-
-[**LinkedIn**](https://www.linkedin.com/in/jetychodipilli) · [**Resume**](https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf) · [**Portfolio**](https://jetychportfolio.netlify.app/) · [**BrainServe Demo**](https://brain-serve-connect-vercel-demo.vercel.app/) · [**ORCID**](https://orcid.org/0009-0008-8585-051X)
-
-**Java Backend · Spring Boot · Security · System Design**
+**Get in touch** · [jetychodipilli@gmail.com](mailto:jetychodipilli@gmail.com) · [Engineering notes](https://jetychportfolio.netlify.app/#blog) · [ORCID](https://orcid.org/0009-0008-8585-051X)
