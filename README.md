@@ -1,22 +1,24 @@
+<p>
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/profile/compact.svg">
   <img src="./assets/profile/cover.svg" width="100%" alt="Jety Chodipilli — Java Backend Developer in Hyderabad, India">
 </picture>
+</p>
 
-I'm **Jety**, a Java developer at **Brainserve Groups**. I build Spring Boot APIs and test what happens when two people try to book the same seat, a payment request repeats, or a visitor checks in twice.
+I'm **Jety**, a Java developer at **Brainserve Groups**. I build Spring Boot APIs and test what happens when two people try to book the same seat, someone retries a payment, or a visitor checks in twice.
 
 **Open to Java backend roles** · Hyderabad, India
 
 <p>
   <a href="https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf"><img src="./assets/profile/resume.svg" width="118" alt="Résumé (PDF)"></a>
-  <a href="https://www.linkedin.com/in/jety-chodipilli"><img src="./assets/profile/linkedin.svg" width="118" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jetychodipilli"><img src="./assets/profile/linkedin.svg" width="118" alt="LinkedIn"></a>
   <a href="https://jetychportfolio.netlify.app/"><img src="./assets/profile/portfolio.svg" width="118" alt="Portfolio website"></a>
   <a href="mailto:jetychodipilli@gmail.com"><img src="./assets/profile/email.svg" width="118" alt="Email Jety"></a>
 </p>
 
 ## Selected work
 
-### <img src="./assets/profile/visitor.svg" width="28" align="middle" alt=""> BrainServe Connect
+### <picture><img src="./assets/profile/visitor.svg" width="28" align="middle" alt=""></picture> BrainServe Connect
 
 **Visitor access and approvals** · Java 21, Spring Boot, PostgreSQL
 
@@ -33,7 +35,7 @@ The [public Spring Boot implementation](https://github.com/JetyChodipilli/V2_Bra
 
 </details>
 
-### <img src="./assets/profile/ticket.svg" width="28" align="middle" alt=""> SeatSure
+### <picture><img src="./assets/profile/ticket.svg" width="28" align="middle" alt=""></picture> SeatSure
 
 **Movie ticket booking** · Spring Boot, Redis, MySQL, Kafka
 
@@ -41,7 +43,7 @@ Two customers can pick the same seat. I built three ways to handle competing hol
 
 [**Repository**](https://github.com/JetyChodipilli/SeatEngine) · [Locking strategies](https://github.com/JetyChodipilli/SeatEngine/blob/main/booking-service/src/main/java/com/seatsure/booking/LockStrategies.java) · [Payment retry test](https://github.com/JetyChodipilli/SeatEngine/blob/main/booking-service/src/test/java/com/seatsure/booking/BookingServiceTest.java)
 
-### <img src="./assets/profile/workflow.svg" width="28" align="middle" alt=""> Client Onboarding
+### <picture><img src="./assets/profile/workflow.svg" width="28" align="middle" alt=""></picture> Client Onboarding
 
 **Versioned workflows** · Spring Boot, PostgreSQL, Next.js
 
@@ -49,11 +51,11 @@ A client halfway through onboarding should keep the steps they started with. I s
 
 [**Repository**](https://github.com/JetyChodipilli/Client-Onboarding) · [Workflow design](https://github.com/JetyChodipilli/Client-Onboarding/blob/main/docs/adr/0008-versioned-workflow-snapshots.md) · [Tenant isolation](https://github.com/JetyChodipilli/Client-Onboarding/blob/main/docs/adr/0004-tenant-isolation.md)
 
-### <img src="./assets/profile/chat.svg" width="28" align="middle" alt=""> getLancer
+### <picture><img src="./assets/profile/chat.svg" width="28" align="middle" alt=""></picture> getLancer
 
 **Team workspaces** · Project chat and file sharing
 
-I worked on keeping client conversations separate from private team discussions. The server checks membership on each request, and a team member cannot reference a private file in a client chat.
+I worked on separate chat rooms for clients and internal teams. The server checks membership on each request, and a team member cannot reference a private file in a client chat.
 
 [**Repository**](https://github.com/JetyChodipilli/getLancer) · [Chat and file permissions](https://github.com/JetyChodipilli/getLancer/blob/main/docs/PROJECT_CHAT.md)
 
