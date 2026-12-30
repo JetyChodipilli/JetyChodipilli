@@ -27,7 +27,7 @@ My day-to-day stack is **Java, Spring Boot, PostgreSQL, Kafka, Redis and Docker*
 💼 **Current:** Jr. Java Developer @ Brainserve Groups Pvt. Ltd.  
 🔎 **Open to Java Backend / Spring Boot opportunities**
 
-[**BrainServe Live Demo**](https://brain-serve-connect-vercel-demo.vercel.app/) · [**Portfolio**](https://jetychportfolio.netlify.app/) · [**LinkedIn**](https://www.linkedin.com/in/jetychodipilli) · [**Resume**](https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf)
+[**BrainServe Live Demo**](https://brain-serve-connect-vercel-demo.vercel.app/) · [**Portfolio**](https://jety-dev-portfolio.jetychodipilli.workers.dev/)) · [**LinkedIn**](https://www.linkedin.com/in/jetychodipilli) · [**Resume**](https://res.cloudinary.com/dtl11fi8q/image/upload/v1790238840/Jety_Chodipilli_Java_Backend_Developer_eyd961.pdf)
 
 </td>
 <td width="32%" align="center" valign="middle">
